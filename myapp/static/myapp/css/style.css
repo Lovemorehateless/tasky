@@ -1,0 +1,41 @@
+/* Main Cursor (Custom SVG) */
+.custom-cursor {
+    position: fixed;
+    width: 40px;
+    height: 40px;
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+    display: block; /* Ensure it's visible */
+}
+
+.custom-cursor img {
+    width: 100%;
+    height: 100%;
+}
+
+/* Follower Cursor */
+.cursor-follower {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 0, 100, 0.3);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 9998;
+    transform: translate(-50%, -50%);
+}
+
+/* Hover Effects */
+a, button, .interactive {
+    cursor: none;
+}
+
+a:hover ~ .custom-cursor img {
+    filter: invert(100%);
+}
+
+a:hover ~ .cursor-follower {
+    transform: scale(2);
+    background: rgba(255, 255, 255, 0.2);
+}
